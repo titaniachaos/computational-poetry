@@ -1,4 +1,4 @@
-# Titania Chaos — A Life in Ruby
+# Titania Chaos — A Self-Portrait
 
 `Titania = Me + Freedom`
 
