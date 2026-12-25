@@ -9,3 +9,7 @@ Love, freedom, and a shaky hand offered anyway.
 A statement about the dynamics of life. A ruby poem inspired by Damyan Damyanov. The experiences change order. The ending stays the same.
 
 ## [Embrace Reality](embrace-reality/README.md)
+
+## [The Space Between Us](the-space-between-us/README.md)
+
+An interactive Python poem about the desire to understand and to be understood, while preserving the autonomy of both voices.

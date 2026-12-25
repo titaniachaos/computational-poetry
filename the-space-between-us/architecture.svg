@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1090" viewBox="0 0 1440 1090" role="img" aria-labelledby="title description">
+  <title id="title">The Space Between Us — Architecture</title>
+  <desc id="description">Two independent voices enter a shared encounter. Each may acknowledge the other's latest words and retain a separate memory. Three other paths, silence, pause and ending, print the first voice's intention.</desc>
+  <defs>
+    <marker id="blueArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#365b92"/></marker>
+    <marker id="orangeArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#bb5b31"/></marker>
+    <marker id="grayArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#78818f"/></marker>
+    <style>
+      .h{font-family:DejaVu Sans,Arial,sans-serif;fill:#253044;font-weight:600}
+      .label{font-family:DejaVu Sans Mono,monospace;fill:#526175;font-size:16px;letter-spacing:1.9px}
+      .code{font-family:DejaVu Sans Mono,monospace;fill:#35445d;font-size:18px}
+      .body{font-family:DejaVu Sans,Arial,sans-serif;fill:#526175;font-size:17px}
+      .section{fill:#e9edf0;stroke:#d9dfe3;stroke-width:1.5}
+      .node{fill:#fff;stroke:#748195;stroke-width:1.7}
+      .voice{fill:#e5edf5;stroke:#6481a7;stroke-width:1.8}
+      .hub{fill:#fff;stroke:#365b92;stroke-width:2}
+      .memory{fill:#f4f6f7;stroke:#8896a5;stroke-width:1.5}
+      .intention{fill:#f9eee8;stroke:#bb5b31;stroke-width:2}
+      .blue{fill:none;stroke:#365b92;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#blueArrow)}
+      .control{fill:none;stroke:#78818f;stroke-width:2;stroke-dasharray:7 6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#grayArrow)}
+      .orange{fill:none;stroke:#bb5b31;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#orangeArrow)}
+    </style>
+  </defs>
+  <rect width="1440" height="1090" rx="18" fill="#f3f5f6"/>
+  <text x="60" y="58" class="h" font-size="35">The Space Between Us</text>
+  <text x="62" y="87" class="label" font-size="16">THE_SPACE_BETWEEN_US.PY  ·  ARCHITECTURE OF AN ENCOUNTER</text>
+  <g aria-label="Independent voices">
+    <rect x="115" y="113" width="500" height="100" rx="10" class="voice"/>
+    <rect x="825" y="113" width="500" height="100" rx="10" class="voice"/>
+    <text x="365" y="141" text-anchor="middle" class="label">VOICE A</text>
+    <text x="365" y="171" text-anchor="middle" class="h" font-size="25">ME</text>
+    <text x="365" y="194" text-anchor="middle" class="body">My words · my choices</text>
+    <text x="1075" y="141" text-anchor="middle" class="label">VOICE B</text>
+    <text x="1075" y="171" text-anchor="middle" class="h" font-size="25">YOU</text>
+    <text x="1075" y="194" text-anchor="middle" class="body">Your words · your choices</text>
+  </g>
+  <path class="blue" d="M365 213 V235 Q365 244 375 244 H572 Q582 244 582 254 V267"/>
+  <path class="blue" d="M1075 213 V235 Q1075 244 1065 244 H868 Q858 244 858 254 V267"/>
+  <g aria-label="Shared encounter">
+    <rect x="435" y="267" width="570" height="104" rx="10" class="hub"/>
+    <text x="720" y="295" text-anchor="middle" class="label">SHARED ENCOUNTER</text>
+    <text x="720" y="326" text-anchor="middle" class="h" font-size="24">encounter(me, you)</text>
+    <text x="720" y="351" text-anchor="middle" class="body">Alternating turns · free words → pending for the other</text>
+  </g>
+  <rect x="60" y="415" width="1320" height="235" rx="13" class="section"/>
+  <text x="720" y="442" text-anchor="middle" class="label">RECEPTION  ·  SEPARATE MEMORIES</text>
+  <path class="blue" d="M582 371 V391 Q582 400 572 400 H365 V454"/>
+  <path class="blue" d="M858 371 V391 Q858 400 868 400 H1075 V454"/>
+  <g aria-label="Acknowledgment by each recipient">
+    <rect x="115" y="454" width="500" height="84" rx="9" class="node"/>
+    <text x="365" y="481" text-anchor="middle" class="label">ME · /HEARD</text>
+    <text x="365" y="509" text-anchor="middle" class="h" font-size="22">listen(heard)</text>
+    <text x="365" y="528" text-anchor="middle" class="body" font-size="16">I acknowledge your latest words</text>
+    <rect x="825" y="454" width="500" height="84" rx="9" class="node"/>
+    <text x="1075" y="481" text-anchor="middle" class="label">YOU · /HEARD</text>
+    <text x="1075" y="509" text-anchor="middle" class="h" font-size="22">listen(heard)</text>
+    <text x="1075" y="528" text-anchor="middle" class="body" font-size="16">You acknowledge my latest words</text>
+  </g>
+  <path class="blue" d="M365 538 V568"/>
+  <path class="blue" d="M1075 538 V568"/>
+  <g aria-label="Separate memories">
+    <rect x="115" y="568" width="500" height="65" rx="9" class="memory"/>
+    <rect x="825" y="568" width="500" height="65" rx="9" class="memory"/>
+    <text x="365" y="594" text-anchor="middle" class="code" font-weight="600">heard_by_me = []</text>
+    <text x="365" y="616" text-anchor="middle" class="body">heard.append(words)</text>
+    <text x="1075" y="594" text-anchor="middle" class="code" font-weight="600">heard_by_you = []</text>
+    <text x="1075" y="616" text-anchor="middle" class="body">heard.append(words)</text>
+    <text x="720" y="582" text-anchor="middle" class="body" font-size="16">Acknowledged.</text>
+    <text x="720" y="603" text-anchor="middle" class="body" font-size="16">Not necessarily</text>
+    <text x="720" y="624" text-anchor="middle" class="body" font-size="16">understood.</text>
+  </g>
+  <rect x="60" y="689" width="1320" height="152" rx="13" class="section"/>
+  <text x="84" y="717" class="label">OTHER PATHS IN ENCOUNTER()</text>
+  <path class="control" d="M1005 319 H1404 Q1415 319 1415 330 V667 Q1415 677 1404 677 H720 V735"/>
+  <path class="control" d="M720 700 V724 H290 V735"/>
+  <path class="control" d="M720 724 H1150 V735"/>
+  <g aria-label="Silence, pause, or end">
+    <rect x="105" y="735" width="370" height="89" rx="9" class="node"/>
+    <rect x="535" y="735" width="370" height="89" rx="9" class="node"/>
+    <rect x="965" y="735" width="370" height="89" rx="9" class="node"/>
+    <text x="290" y="760" text-anchor="middle" class="h" font-size="22">Silence</text>
+    <text x="290" y="784" text-anchor="middle" class="code" font-size="16">/silence · empty line</text>
+    <text x="290" y="809" text-anchor="middle" class="body" font-size="16">Both choose: shared · blank: unknown</text>
+    <text x="720" y="760" text-anchor="middle" class="h" font-size="22">Pause</text>
+    <text x="720" y="784" text-anchor="middle" class="code">/pause</text>
+    <text x="720" y="809" text-anchor="middle" class="body">Both must choose /resume</text>
+    <text x="1150" y="760" text-anchor="middle" class="h" font-size="22">End</text>
+    <text x="1150" y="784" text-anchor="middle" class="code">/end</text>
+    <text x="1150" y="809" text-anchor="middle" class="body">finally: close both generators</text>
+  </g>
+  <path class="orange" d="M290 824 V864 Q290 873 300 873 H530 Q540 873 540 883 V899"/>
+  <path class="orange" d="M720 824 V899"/>
+  <path class="orange" d="M1150 824 V864 Q1150 873 1140 873 H910 Q900 873 900 883 V899"/>
+  <g aria-label="Intention printed on silence, pause, and ending">
+    <rect x="350" y="899" width="740" height="130" rx="10" class="intention"/>
+    <text x="720" y="925" text-anchor="middle" class="label" fill="#9e4b2a">MY INTENTION · PRINTED ON EACH PATH ABOVE</text>
+    <text x="720" y="956" text-anchor="middle" class="h" font-size="22">intention()</text>
+    <text x="720" y="982" text-anchor="middle" class="body" font-size="18">I want there to be room for you. I want there to be room for me.</text>
+    <text x="720" y="1007" text-anchor="middle" class="body" font-size="18">With trust, with freedom, with compassion.</text>
+  </g>
+  <g aria-label="Legend">
+    <line x1="65" x2="95" y1="1060" y2="1060" stroke="#365b92" stroke-width="3"/>
+    <text x="107" y="1065" class="body" font-size="16">Words and reception</text>
+    <line x1="335" x2="365" y1="1060" y2="1060" stroke="#78818f" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="377" y="1065" class="body" font-size="16">Control paths</text>
+    <line x1="565" x2="595" y1="1060" y2="1060" stroke="#bb5b31" stroke-width="3"/>
+    <text x="607" y="1065" class="body" font-size="16">Intention</text>
+    <text x="1375" y="1065" text-anchor="end" class="body" font-size="15">Logical paths, not a timed sequence.</text>
+  </g>
+</svg>
