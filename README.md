@@ -1,15 +1,35 @@
 # Titania Chaos — Computational Poetry
 
-## [Titania Chaos — A Self-Portrait](titania-self-portrait/README.md)
+I explore programming languages as a medium for poetry, philosophical thought and artistic expression.
+
+What interests me is the relationship between the structure of a programming language and the way we think, experience life and relate to one another.
+
+The code itself becomes part of the poetic language.
+
+— Titania Chaos
+
+## Works
+
+### [Titania Chaos — A Self-Portrait](titania-self-portrait/README.md)
+
+*Ruby*
 
 Love, freedom, and a shaky hand offered anyway.
 
-## [I had nothing, I had, I have nothing again](a-life-in-ruby/README.md)
+### [I had nothing, I had, I have nothing again](a-life-in-ruby/README.md)
 
-A statement about the dynamics of life. A ruby poem inspired by Damyan Damyanov. The experiences change order. The ending stays the same.
+*Ruby*
 
-## [Embrace Reality](embrace-reality/README.md)
+Inspired by the Bulgarian poet Damyan Damyanov. The experiences change order. The ending stays the same.
 
-## [The Space Between Us](the-space-between-us/README.md)
+### [Embrace Reality](embrace-reality/README.md)
 
-An interactive Python poem about the desire to understand and to be understood, while preserving the autonomy of both voices.
+*Python*
+
+Life interrupts our plans. Acceptance remains an undefined function.
+
+### [The Space Between Us](the-space-between-us/README.md)
+
+*Python — interactive*
+
+A poem for two voices about the desire to understand and to be understood, while preserving the autonomy of both.
