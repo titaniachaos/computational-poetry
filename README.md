@@ -33,3 +33,9 @@ Life interrupts our plans. Acceptance remains an undefined function.
 *Python — interactive*
 
 A poem for two voices about the desire to understand and to be understood, while preserving the autonomy of both.
+
+### [Moments of Waiting](moments-of-waiting/README.md)
+
+*Python — asynchronous*
+
+A poem about waiting, uncertainty and the effort to carry on.

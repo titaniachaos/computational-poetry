@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1160" viewBox="0 0 1440 1160" role="img" aria-labelledby="title description">
+  <title id="title">Moments of Waiting — Asynchronous Execution</title>
+  <desc id="description">An unresolved future suspends a waiting task; the main coroutine continues with a sequence of thoughts. When that sequence ends, the waiting task is still pending. The poem prints its last two lines and the event loop cleans up the task.</desc>
+  <defs>
+    <marker id="blueArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#365b92"/></marker>
+    <marker id="orangeArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#bb5b31"/></marker>
+    <style>
+      .h{font-family:DejaVu Sans,Arial,sans-serif;fill:#253044;font-weight:600}
+      .label{font-family:DejaVu Sans Mono,monospace;fill:#526175;font-size:16px;letter-spacing:1.9px}
+      .code{font-family:DejaVu Sans Mono,monospace;fill:#35445d;font-size:18px}
+      .body{font-family:DejaVu Sans,Arial,sans-serif;fill:#526175;font-size:17px}
+      .verse{font-family:DejaVu Sans,Arial,sans-serif;fill:#35445d;font-size:20px}
+      .section{fill:#e9edf0;stroke:#d9dfe3;stroke-width:1.5}
+      .node{fill:#fff;stroke:#748195;stroke-width:1.7}
+      .active{fill:#e5edf5;stroke:#6481a7;stroke-width:1.8}
+      .pending{fill:#f9eee8;stroke:#bb5b31;stroke-width:1.8}
+      .blue{fill:none;stroke:#365b92;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#blueArrow)}
+      .orange{fill:none;stroke:#bb5b31;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:8 7;marker-end:url(#orangeArrow)}
+    </style>
+  </defs>
+  <rect width="1440" height="1160" rx="18" fill="#f3f5f6"/>
+  <text x="60" y="58" class="h" font-size="35">Moments of Waiting</text>
+  <text x="62" y="87" class="label">MOMENTS_OF_WAITING.PY  ·  ASYNCHRONOUS EXECUTION</text>
+  <g aria-label="Start and create the unresolved future">
+    <rect x="400" y="111" width="640" height="115" rx="10" class="node"/>
+    <text x="720" y="138" text-anchor="middle" class="label">MAIN COROUTINE · EVENT LOOP</text>
+    <text x="720" y="168" text-anchor="middle" class="h" font-size="23">asyncio.run(main())</text>
+    <text x="720" y="196" text-anchor="middle" class="code">answer = create_future()</text>
+    <text x="720" y="216" text-anchor="middle" class="body">The future has no result.</text>
+  </g>
+  <path class="blue" d="M570 226 V247 Q570 256 560 256 H380 V280"/>
+  <path class="blue" d="M870 226 V247 Q870 256 880 256 H1060 V280"/>
+  <g aria-label="Two simultaneous paths">
+    <rect x="60" y="280" width="640" height="520" rx="13" class="section"/>
+    <rect x="740" y="280" width="640" height="520" rx="13" class="section"/>
+    <rect x="80" y="296" width="600" height="91" rx="9" class="pending"/>
+    <text x="380" y="322" text-anchor="middle" class="label">WAITING TASK</text>
+    <text x="380" y="352" text-anchor="middle" class="h" font-size="23">wait_for_you(answer)</text>
+    <text x="380" y="375" text-anchor="middle" class="code">create_task(...)</text>
+    <rect x="760" y="296" width="600" height="91" rx="9" class="active"/>
+    <text x="1060" y="322" text-anchor="middle" class="label">MAIN COROUTINE</text>
+    <text x="1060" y="352" text-anchor="middle" class="h" font-size="23">await carry_on()</text>
+    <text x="1060" y="375" text-anchor="middle" class="body">Continues while waiting is suspended</text>
+  </g>
+  <path class="blue" d="M380 387 V410"/>
+  <path class="blue" d="M1060 387 V410"/>
+  <g aria-label="The waiting task prints its opening and suspends">
+    <rect x="80" y="410" width="600" height="370" rx="9" fill="#f9eee8" stroke="#bb5b31" stroke-width="1.7" stroke-dasharray="7 6"/>
+    <text x="380" y="452" text-anchor="middle" class="verse">I have so much I want to tell you.</text>
+    <text x="380" y="481" text-anchor="middle" class="verse">I want to know how you are.</text>
+    <text x="380" y="510" text-anchor="middle" class="verse">I want you to want to know how I am.</text>
+    <rect x="210" y="548" width="340" height="83" rx="8" class="pending"/>
+    <text x="380" y="582" text-anchor="middle" class="h" font-size="24">await answer</text>
+    <text x="380" y="610" text-anchor="middle" class="label">SUSPENDED</text>
+    <path d="M380 631 V714" stroke="#bb5b31" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+    <circle cx="380" cy="721" r="6" fill="#f9eee8" stroke="#bb5b31" stroke-width="2"/>
+    <text x="380" y="749" text-anchor="middle" class="body">No result is supplied.</text>
+  </g>
+  <g aria-label="The continuing coroutine prints nine thoughts">
+    <rect x="760" y="410" width="600" height="370" rx="9" class="node"/>
+    <line x1="780" y1="428" x2="780" y2="762" stroke="#365b92" stroke-width="3"/>
+    <text x="802" y="441" class="label">FOR THOUGHT IN THOUGHTS</text>
+    <text x="802" y="477" class="body">One moment I hope that you will come back.</text>
+    <text x="802" y="504" class="body">The next I fear that I have already lost you.</text>
+    <text x="802" y="541" class="body">I look for all the mistakes I might have made.</text>
+    <text x="802" y="568" class="body">I want to do everything right.</text>
+    <text x="802" y="595" class="body">But it is not possible.</text>
+    <text x="802" y="632" class="body">I want to be close to you.</text>
+    <text x="802" y="668" class="body">I want to take care of myself.</text>
+    <text x="802" y="695" class="body">I do not know how to do that right now.</text>
+    <text x="802" y="732" class="h" font-size="18">I am nearly always waiting.</text>
+    <text x="802" y="760" class="code" font-size="16">await asyncio.sleep(0) between thoughts</text>
+  </g>
+  <path class="orange" d="M380 800 V844 H567 V865"/>
+  <path class="blue" d="M1060 800 V844 H873 V865"/>
+  <text x="390" y="827" class="label" font-size="14">STATE INSPECTED</text>
+  <text x="1050" y="827" text-anchor="end" class="label" font-size="14">CARRY_ON() RETURNS</text>
+  <g aria-label="The main coroutine inspects the waiting task">
+    <rect x="440" y="865" width="560" height="79" rx="9" class="node"/>
+    <text x="720" y="895" text-anchor="middle" class="h" font-size="22">if not waiting.done():</text>
+    <text x="720" y="923" text-anchor="middle" class="code">True · waiting task is still pending</text>
+  </g>
+  <path class="blue" d="M720 944 V976"/>
+  <g aria-label="The closing lines">
+    <rect x="340" y="976" width="760" height="104" rx="10" class="pending"/>
+    <text x="720" y="1006" text-anchor="middle" class="label">THE POEM ENDS</text>
+    <text x="720" y="1037" text-anchor="middle" class="h" font-size="22">I do not want to live on standby.</text>
+    <text x="720" y="1065" text-anchor="middle" class="h" font-size="22">I do not know how not to wait.</text>
+  </g>
+  <text x="720" y="1105" text-anchor="middle" class="body">At shutdown, asyncio.run() cancels the unresolved task.</text>
+  <g aria-label="Legend">
+    <line x1="65" x2="101" y1="1136" y2="1136" stroke="#365b92" stroke-width="3"/>
+    <text x="113" y="1142" class="body">Execution continues</text>
+    <line x1="395" x2="431" y1="1136" y2="1136" stroke="#bb5b31" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <text x="443" y="1142" class="body">Suspended task / state inspection</text>
+    <text x="1375" y="1142" text-anchor="end" class="body">Logical paths, not measured time.</text>
+  </g>
+</svg>
